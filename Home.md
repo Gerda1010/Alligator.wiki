@@ -1,0 +1,1 @@
+Idėjos aprašas
